@@ -34,6 +34,19 @@ PHP (Basics)
 
 Python 🐍
 JavaScript ⚡
+
+
+🧰 Tech Toolbox
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,pycharm" />
+</p>
+
+- 💻 **Visual Studio Code (VS Code) – محرر الأكواد وتطوير الويب.
+- 🐍 **PyCharm** – بيئة تطوير Python.
+
+
+
 📚 أهدافي المستقبلية
 احتراف Python.
 احتراف JavaScript.
