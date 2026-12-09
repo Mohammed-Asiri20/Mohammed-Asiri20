@@ -43,13 +43,7 @@ JavaScript ⚡
 تطوير مهارات التعامل مع قواعد البيانات.
 📊 GitHub Statistics
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Mohammed-Asiri20&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammed-Asiri20&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
 
 🤝 تواصل معي
 
