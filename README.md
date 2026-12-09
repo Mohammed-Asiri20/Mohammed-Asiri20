@@ -1,3 +1,5 @@
+<img src="images/hello-code.png" alt="Hello Code">
+
 <h1 align="center">👋 مرحباً، أنا محمد عسيري, مبرمج ومطور ويب</h1>
 
 <h3 align="center">
