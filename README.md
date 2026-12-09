@@ -22,13 +22,11 @@
 <img src="https://skillicons.dev/icons?i=html,css,php" />
 </p>
 
-التقنيات التي تعلمتها وأسعى إلى احترافها
-
 HTML5
 CSS3
 PL/SQL
 PHP (Basics)
-التقنيات التي ان احترفها
+التقنيات التي أتعلمها وأسعى إلى احترافها
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=python,js" />
